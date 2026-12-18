@@ -1,0 +1,17 @@
+# Логи и диагностика (создаются при запуске)
+binder-error.log
+TutorialDiagnostics/
+webview-capture.png
+
+# Загружается автоматически при первом запуске
+WebView2Loader.dll
+
+# Архивы и пользовательские данные
+*.zip
+*.7z
+settings.json
+profiles.json
+notes.json
+render-mode2.ini
+
+release/
