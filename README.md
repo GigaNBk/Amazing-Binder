@@ -85,7 +85,7 @@
 ```text
 Amazing Binder/
 ├── Amazing Binder.ahk              основной скрипт (AHK + встроенный HTML/CSS/JS интерфейс)
-└── AmazingBinder_TutorialAssets/   стикеры помощника обучения
+└── AmazingBinder_TutorialAssets/   стикеры помощника обучения (Временно удалено из-за возможных нарушений Авторского Права)
 docs/
 ├── TutorialAuthoring.md            памятка по редактированию шагов обучения
 └── screenshots/                    скриншоты для README
