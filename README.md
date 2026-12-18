@@ -86,7 +86,6 @@
 Amazing Binder/
 ├── Amazing Binder.ahk              основной скрипт (AHK + встроенный HTML/CSS/JS интерфейс)
 └── AmazingBinder_TutorialAssets/   стикеры помощника обучения
-Publish-to-GitHub.bat               скрипт для автора: загрузка правок и публикация релизов
 docs/
 ├── TutorialAuthoring.md            памятка по редактированию шагов обучения
 └── screenshots/                    скриншоты для README
