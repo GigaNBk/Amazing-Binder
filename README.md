@@ -4,18 +4,14 @@
 
 **RP-биндер для игры AMAZING ONLINE (CRMP)**
 
-![Версия](https://img.shields.io/badge/версия-1.8.6-b8a4ff)
-![Статус](https://img.shields.io/badge/статус-beta-orange)
+![Версия](https://img.shields.io/badge/версия-1.9.1-b8a4ff)
+![Статус](https://img.shields.io/badge/статус-release-green)
 ![AutoHotkey](https://img.shields.io/badge/AutoHotkey-v2.0-green)
 ![Платформа](https://img.shields.io/badge/Windows-10%20%7C%2011-blue)
 
 ![Главное окно Amazing Binder](docs/screenshots/main-window.png)
 
 </div>
-
-> [!WARNING]
-> **Бета-сборка.** Программа ещё не полностью готова: возможны ошибки и недоработки.
-> Перед обновлением делайте резервную копию папки `Документы\AmazingBinder`.
 
 > [!IMPORTANT]
 > **Биндер создан специально для AMAZING ONLINE.** Проверки RP-правил, подсказки, примеры и правила сервера в обучении
